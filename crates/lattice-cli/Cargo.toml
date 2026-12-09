@@ -30,7 +30,7 @@ hmac = "=0.13.0"
 sha2 = "=0.11.1"
 pbkdf2 = { version = "=0.13.0", features = ["hmac"] }
 rcgen = { version = "=0.14.10", default-features = false, features = ["crypto", "pem", "ring"] }
-rustls = { version = "=0.23.46", default-features = false, features = ["std", "ring", "tls12"] }
+rustls = { version = "=0.23.47", default-features = false, features = ["std", "ring", "tls12"] }
 lattice-sim = { path = "../lattice-sim" }
 lattice-testkit = { path = "../lattice-testkit" }
 
