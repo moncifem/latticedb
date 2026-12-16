@@ -21,7 +21,7 @@ lattice-engines = { path = "../../crates/lattice-engines", default-features = fa
 lattice-seams = { path = "../../crates/lattice-seams" }
 lattice-sim = { path = "../../crates/lattice-sim" }
 serde = { version = "=1.0.229", features = ["derive"] }
-serde_json = "=1.0.154"
+serde_json = "=1.0.157"
 sqlparser = { version = "=0.63.0", optional = true, default-features = false, features = ["std"] }
 datafusion = { version = "=55.2.0", optional = true, default-features = false, features = ["sql"] }
 tokio = { version = "=1.53.3", optional = true, default-features = false, features = ["rt", "time", "sync"] }
